@@ -1,0 +1,9 @@
+shaders = 1
+
+shader0 = shaders/crt-dusha.slang
+scale_type0 = viewport
+scale0 = 1.0
+
+scanline_gap_size = -1.0
+scanline_direction = 2.0
+preset_param = 1.0
